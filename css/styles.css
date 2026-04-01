@@ -1,0 +1,527 @@
+/* ============================================
+   ELÉVATION INTERIORS - Custom Styles
+   ============================================ */
+
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Manrope:wght@200..800&display=swap');
+
+/* ============================================
+   CSS Variables
+   ============================================ */
+:root {
+  /* Colors */
+  --color-surface-bright: #fdf9f6;
+  --color-primary-fixed: #caeada;
+  --color-on-tertiary-fixed: #271907;
+  --color-tertiary-fixed: #fadec0;
+  --color-on-surface: #1c1b1a;
+  --color-secondary-fixed: #e1e3e2;
+  --color-tertiary: #3c2b17;
+  --color-primary-container: #2e4a3f;
+  --color-on-primary-container: #9ab9ab;
+  --color-background: #fdf9f6;
+  --color-surface-container-high: #ebe7e4;
+  --color-primary: #173329;
+  --color-on-secondary-fixed-variant: #444747;
+  --color-on-primary-fixed: #032017;
+  --color-inverse-surface: #31302f;
+  --color-secondary-container: #e1e3e2;
+  --color-tertiary-fixed-dim: #ddc2a6;
+  --color-surface-container-highest: #e5e2df;
+  --color-surface-variant: #e5e2df;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-secondary-fixed: #191c1c;
+  --color-surface-tint: #486458;
+  --color-on-tertiary: #ffffff;
+  --color-inverse-on-surface: #f4f0ed;
+  --color-on-tertiary-container: #c7ae92;
+  --color-on-secondary: #ffffff;
+  --color-on-background: #1c1b1a;
+  --color-surface-dim: #ddd9d6;
+  --color-surface-container: #f1edea;
+  --color-on-primary-fixed-variant: #304c41;
+  --color-on-surface-variant: #424845;
+  --color-primary-fixed-dim: #aecebf;
+  --color-tertiary-container: #54412c;
+  --color-on-primary: #ffffff;
+  --color-outline-variant: #c1c8c3;
+  --color-outline: #727974;
+  --color-surface-container-low: #f7f3f0;
+  --color-secondary: #5c5f5f;
+  --color-on-tertiary-fixed-variant: #56432e;
+  --color-on-secondary-container: #626565;
+  --color-surface: #fdf9f6;
+  --color-error: #ba1a1a;
+
+  /* Typography */
+  --font-headline: 'Newsreader', serif;
+  --font-body: 'Manrope', sans-serif;
+  --font-label: 'Manrope', sans-serif;
+
+  /* Transitions */
+  --transition-fast: 0.3s ease;
+  --transition-medium: 0.5s ease;
+  --transition-slow: 0.8s ease;
+
+  /* Shadows */
+  --shadow-ambient: 0 10px 40px rgba(28, 27, 26, 0.05);
+  --shadow-hover: 0 20px 60px rgba(28, 27, 26, 0.08);
+  --shadow-card: 0 4px 20px rgba(28, 27, 26, 0.06);
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-primary-fixed);
+  color: var(--color-on-primary-fixed);
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+.font-headline {
+  font-family: var(--font-headline);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-label {
+  font-family: var(--font-label);
+}
+
+.font-serif {
+  font-family: var(--font-headline);
+}
+
+.serif-italic {
+  font-style: italic;
+}
+
+/* ============================================
+   Material Symbols
+   ============================================ */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  font-size: 24px;
+}
+
+/* ============================================
+   Navigation
+   ============================================ */
+.nav-link {
+  position: relative;
+  transition: color var(--transition-fast);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-primary);
+  transition: width var(--transition-medium);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  transform: translateX(100%);
+  transition: transform var(--transition-medium);
+}
+
+.mobile-menu.open {
+  transform: translateX(0);
+}
+
+.mobile-menu-overlay {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-fast), visibility var(--transition-fast);
+}
+
+.mobile-menu-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ============================================
+   Page Transitions
+   ============================================ */
+.page-transition {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================
+   Hover Effects
+   ============================================ */
+.hover-lift {
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.img-zoom {
+  transition: transform 1s ease;
+}
+
+.img-zoom:hover {
+  transform: scale(1.05);
+}
+
+/* Arrow animation */
+.arrow-hover {
+  transition: transform var(--transition-fast);
+}
+
+.arrow-hover:hover {
+  transform: translateX(4px);
+}
+
+/* ============================================
+   Cards
+   ============================================ */
+.card {
+  background-color: var(--color-surface-container-lowest);
+  transition: background-color var(--transition-medium), transform var(--transition-medium);
+}
+
+.card:hover {
+  background-color: var(--color-surface-container);
+}
+
+/* Process Cards (Services) */
+.process-card {
+  transition: background-color var(--transition-medium);
+}
+
+.process-card .card-number {
+  transition: color var(--transition-medium);
+}
+
+.process-card .card-icon {
+  transition: color var(--transition-medium);
+}
+
+.process-card .card-content {
+  transition: color var(--transition-medium);
+}
+
+.process-card:hover {
+  background-color: var(--color-primary);
+}
+
+.process-card:hover .card-number {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.process-card:hover .card-icon {
+  color: white;
+}
+
+.process-card:hover .card-content {
+  color: white;
+}
+
+/* ============================================
+   Form Styles
+   ============================================ */
+.form-input {
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background-color: var(--color-surface-container-low);
+}
+
+.form-input::placeholder {
+  color: var(--color-on-surface-variant);
+  opacity: 0.5;
+}
+
+/* Custom Select */
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23727974' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0 center;
+  background-size: 1.2em;
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  transition: background-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-container);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  border: 1px solid var(--color-outline-variant);
+  background-color: transparent;
+  color: var(--color-primary);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-primary);
+  background-color: rgba(23, 51, 41, 0.05);
+}
+
+/* ============================================
+   Scrollbar
+   ============================================ */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+.glass {
+  background-color: rgba(253, 249, 246, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.ghost-border {
+  border: 1px solid rgba(193, 200, 195, 0.15);
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.6s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.5s ease-out forwards;
+}
+
+/* Stagger delays */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+/* ============================================
+   Image Overlay Effects
+   ============================================ */
+.img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(23, 51, 41, 0.1), transparent);
+  opacity: 0;
+  transition: opacity var(--transition-medium);
+}
+
+.img-container:hover .img-overlay {
+  opacity: 1;
+}
+
+/* ============================================
+   Quote Styling
+   ============================================ */
+.quote-border::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: var(--color-primary);
+  opacity: 0.1;
+}
+
+/* ============================================
+   Floating Gallery Element
+   ============================================ */
+.floating-element {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ============================================
+   Tonal Transitions
+   ============================================ */
+.tonal-transition {
+  transition: background-color var(--transition-medium);
+}
+
+/* ============================================
+   Responsive Adjustments
+   ============================================ */
+@media (max-width: 768px) {
+  .mobile-nav {
+    display: flex;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  .mobile-nav {
+    display: none;
+  }
+
+  .desktop-nav {
+    display: flex;
+  }
+}
+
+/* ============================================
+   Loading States
+   ============================================ */
+.loading {
+  position: relative;
+  overflow: hidden;
+}
+
+.loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    left: 100%;
+  }
+}
+
+/* ============================================
+   Focus States (Accessibility)
+   ============================================ */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+@media print {
+  nav,
+  footer,
+  .no-print {
+    display: none;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+}

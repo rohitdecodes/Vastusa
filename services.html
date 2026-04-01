@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Services | VASTUSA INTERIOR HUB</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Manrope:wght@200..800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-bright": "#fdf9f6",
+            "primary-fixed": "#caeada",
+            "on-tertiary-fixed": "#271907",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#fadec0",
+            "on-surface": "#1c1b1a",
+            "secondary-fixed": "#e1e3e2",
+            "tertiary": "#3c2b17",
+            "secondary-fixed-dim": "#c5c7c6",
+            "primary-container": "#2e4a3f",
+            "on-primary-container": "#9ab9ab",
+            "background": "#fdf9f6",
+            "on-error": "#ffffff",
+            "surface-container-high": "#ebe7e4",
+            "primary": "#173329",
+            "on-secondary-fixed-variant": "#444747",
+            "on-primary-fixed": "#032017",
+            "inverse-surface": "#31302f",
+            "secondary-container": "#e1e3e2",
+            "tertiary-fixed-dim": "#ddc2a6",
+            "surface-container-highest": "#e5e2df",
+            "surface-variant": "#e5e2df",
+            "surface-container-lowest": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#191c1c",
+            "surface-tint": "#486458",
+            "on-tertiary": "#ffffff",
+            "inverse-on-surface": "#f4f0ed",
+            "on-tertiary-container": "#c7ae92",
+            "on-secondary": "#ffffff",
+            "on-background": "#1c1b1a",
+            "surface-dim": "#ddd9d6",
+            "surface-container": "#f1edea",
+            "on-primary-fixed-variant": "#304c41",
+            "on-surface-variant": "#424845",
+            "primary-fixed-dim": "#aecebf",
+            "inverse-primary": "#aecebf",
+            "tertiary-container": "#54412c",
+            "on-primary": "#ffffff",
+            "outline-variant": "#c1c8c3",
+            "outline": "#727974",
+            "surface-container-low": "#f7f3f0",
+            "secondary": "#5c5f5f",
+            "on-tertiary-fixed-variant": "#56432e",
+            "on-secondary-container": "#626565",
+            "surface": "#fdf9f6",
+            "error": "#ba1a1a"
+          },
+          fontFamily: {
+            "headline": ["Newsreader", "serif"],
+            "body": ["Manrope", "sans-serif"],
+            "label": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+    .serif-italic { font-style: italic; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .page-transition { animation: fadeIn 0.6s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hover-lift {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(28, 27, 26, 0.08);
+    }
+    .img-zoom {
+      transition: transform 1s ease;
+    }
+    .img-zoom:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+  <!-- Top Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-[#fdf9f6]/70 backdrop-blur-xl shadow-sm shadow-[#1c1b1a]/5">
+    <div class="flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+      <a href="index.html" class="font-serif text-2xl font-light tracking-tighter text-[#173329]">VASTUSA INTERIOR HUB</a>
+      <div class="hidden md:flex items-center gap-10">
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="index.html">Home</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="portfolio.html">Portfolio</a>
+        <a class="text-[#173329] border-b border-[#173329]/20 pb-1 font-serif text-lg tracking-tight transition-colors duration-300" href="services.html">Services</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="contact.html">Contact</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <a href="contact.html" class="bg-primary text-on-primary px-8 py-2.5 rounded-md font-label text-sm tracking-widest uppercase opacity-80 hover:opacity-100 transition-opacity">
+        Inquire
+      </a>
+      <button id="mobileMenuBtn" class="md:hidden p-2" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobileMenuOverlay" class="mobile-menu-overlay fixed inset-0 bg-black/50 z-50 md:hidden"></div>
+
+  <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-surface-bright z-50 p-8 md:hidden">
+    <div class="flex justify-between items-center mb-12">
+      <span class="font-serif text-xl text-primary">Menu</span>
+      <button id="mobileMenuClose" class="p-2" aria-label="Close menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col space-y-6">
+      <a class="text-xl font-serif text-on-surface" href="index.html">Home</a>
+      <a class="text-xl font-serif text-on-surface" href="portfolio.html">Portfolio</a>
+      <a class="text-xl font-serif text-primary" href="services.html">Services</a>
+      <a class="text-xl font-serif text-on-surface" href="contact.html">Contact</a>
+      <a class="text-xl font-serif text-on-surface" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </div>
+
+  <main class="page-transition">
+    <!-- Hero Section -->
+    <section class="px-12 mb-32 pt-40">
+      <div class="max-w-7xl mx-auto grid grid-cols-12 gap-8 items-end">
+        <div class="col-span-12 lg:col-span-7">
+          <span class="font-label text-xs tracking-[0.3em] uppercase text-primary mb-6 block">The Methodology</span>
+          <h1 class="font-headline text-7xl lg:text-9xl leading-[0.9] tracking-tighter text-primary">
+            Guided by <br/><span class="serif-italic font-light">Intent</span>
+          </h1>
+        </div>
+        <div class="col-span-12 lg:col-span-5 lg:pb-4">
+          <p class="text-lg leading-relaxed text-on-surface-variant max-w-md">
+            Our approach is a symphony of architecture and emotion. We don't just decorate spaces; we curate environments that serve as the silent backdrop to your most meaningful moments.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Gallery Fragment -->
+    <section class="px-12 mb-40 overflow-hidden">
+      <div class="max-w-[1600px] mx-auto relative flex justify-center">
+        <div class="relative w-full aspect-[21/9]">
+          <img alt="Serene living space" class="w-full h-full object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1PXqBrM0PyXleIbuDUPUYsRpf5KnZ4SgEIWmunlTQnj92uyUzj_vx2d1OJIkvDj4af6VQ_2FDR18INFy4lHrO5MvVJFxwP-noJumUbDsz2F7rgJAUA8J26Lyi18YXaspzASMwfWz7MpViemsthyaadBAA5OmAgpOT-3NM_xxs4ToDCi98jTrw8zRjuu9ePzkweC4XrreQt2dj5F5aJ7Wvfu2Ua-0VX1SgQ_2dcB_73UyjgA9ZH_BhKUeUp_OuZC3S3vqLb3LMe_I"/>
+          <!-- Floating Element -->
+          <div class="absolute -bottom-12 right-24 bg-surface-container-lowest p-12 max-w-sm shadow-sm hidden lg:block hover-lift">
+            <h3 class="font-headline text-3xl mb-4 text-primary">Atmospheric Precision</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">
+              Every texture is selected for its tactile resonance, every light source for its ability to soften the edges of the day.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Process: Bento Grid Style -->
+    <section class="bg-surface-container-low py-32 px-12">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-20">
+          <h2 class="font-headline text-5xl text-primary mb-4">The Evolution of Space</h2>
+          <div class="w-24 h-0.5 bg-primary/10"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
+          <!-- Step 1: Consultation -->
+          <div class="bg-surface-container-lowest p-10 flex flex-col justify-between group hover:bg-primary transition-colors duration-500 min-h-[450px] hover-lift">
+            <div>
+              <span class="font-headline text-6xl text-primary/10 group-hover:text-white/20 transition-colors">01</span>
+              <div class="mt-8 mb-6">
+                <span class="material-symbols-outlined text-4xl text-primary group-hover:text-white transition-colors">forum</span>
+              </div>
+              <h3 class="font-headline text-2xl text-primary group-hover:text-white mb-4">Consultation</h3>
+              <p class="text-sm text-on-surface-variant group-hover:text-white/70 leading-relaxed">
+                The dialogue begins. We explore your lifestyle, your rituals, and the quiet aspirations you have for your sanctuary.
+              </p>
+            </div>
+            <div class="pt-8 opacity-0 group-hover:opacity-100 transition-opacity">
+              <img alt="Consultation details" class="w-full h-32 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOkhe7rEtjMFUf0sixhGen-wFSsiw9f-xACNVxlU3lzjxuLWXqMPUwuFn17cb4sUCDeoqeOzYSktBAMCBOQgdMWOZcjOwfAufCp3wI_gHxk-hLdZAtTcxytelWraUFWck9DScLqE7erwfM05IURMQupOhVeNjdDxG8Y-C1AikHqWpx3XMogJWVjwpOILp6SO-aRRQkxxVrrPTM1Ir9Up7-k0s7qM4n_29bY4faWPWIkWPX8o0VjMtauv71XL1FeMCVSoZpcTRUYGU"/>
+            </div>
+          </div>
+
+          <!-- Step 2: Design Proposal -->
+          <div class="bg-surface-container-lowest p-10 flex flex-col justify-between group hover:bg-primary transition-colors duration-500 min-h-[450px] hover-lift">
+            <div>
+              <span class="font-headline text-6xl text-primary/10 group-hover:text-white/20 transition-colors">02</span>
+              <div class="mt-8 mb-6">
+                <span class="material-symbols-outlined text-4xl text-primary group-hover:text-white transition-colors">architecture</span>
+              </div>
+              <h3 class="font-headline text-2xl text-primary group-hover:text-white mb-4">Design Proposal</h3>
+              <p class="text-sm text-on-surface-variant group-hover:text-white/70 leading-relaxed">
+                Concepts take form through curated mood boards, 3D visualizations, and a tactile selection of materials that define the palette.
+              </p>
+            </div>
+            <div class="pt-8 opacity-0 group-hover:opacity-100 transition-opacity">
+              <img alt="Design proposal visual" class="w-full h-32 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9dateI8uX6X2DSdUFu6WQZRzyushRrpeWESgFFKaGGvKFgiJbA-G9YttYW3yVUt7VsvF3zcE-3JGn7t64PZZK9w62n10Y6kfPbVuxI0qhPhtzUAElxgQTev5cb5DWEMRuumQHAakjU-nh_KYAPVjzY9DzKgbNceT0xHYaZD4XzU945WCWXLW35A41GuCFETfVU0WcD0zOphuFoaQjxjiSkL6xxkC0Bk-LV_ghb-6q8w7iMZn20uWNZu1-wHhhw4ICyzhNS6mRZqQ"/>
+            </div>
+          </div>
+
+          <!-- Step 3: Execution -->
+          <div class="bg-surface-container-lowest p-10 flex flex-col justify-between group hover:bg-primary transition-colors duration-500 min-h-[450px] hover-lift">
+            <div>
+              <span class="font-headline text-6xl text-primary/10 group-hover:text-white/20 transition-colors">03</span>
+              <div class="mt-8 mb-6">
+                <span class="material-symbols-outlined text-4xl text-primary group-hover:text-white transition-colors">handyman</span>
+              </div>
+              <h3 class="font-headline text-2xl text-primary group-hover:text-white mb-4">Execution</h3>
+              <p class="text-sm text-on-surface-variant group-hover:text-white/70 leading-relaxed">
+                Precision in motion. Our trusted craftsmen and project managers bring the vision to life with meticulous attention to detail.
+              </p>
+            </div>
+            <div class="pt-8 opacity-0 group-hover:opacity-100 transition-opacity">
+              <img alt="Execution phase" class="w-full h-32 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD30vTKSWkleVaUI-UIXrVlE-p7RJHjHZ5NkH9R8CiMobkYJ3JZim5GIyhaPjgULAJ2GCGxULZOST2jYf7zxtO97E0xzt4n7D97reV02yJQh8s7HjyXbN3gcXOxIziSGGpjV8NWFPBHk-SzRK1k5Eb2Q9RBA5Uh5E5GxwC6SRvIcZ9XRDoXgt_u6H5JI7ZAF5S-b22GgJ-V1ej3A1SyNAni0I21bb_lL3bMic1ItEafTDdedwxgxSOGQto_Sif_Qf9cwggXgh01-18"/>
+            </div>
+          </div>
+
+          <!-- Step 4: Styling & Handover -->
+          <div class="bg-surface-container-lowest p-10 flex flex-col justify-between group hover:bg-primary transition-colors duration-500 min-h-[450px] hover-lift">
+            <div>
+              <span class="font-headline text-6xl text-primary/10 group-hover:text-white/20 transition-colors">04</span>
+              <div class="mt-8 mb-6">
+                <span class="material-symbols-outlined text-4xl text-primary group-hover:text-white transition-colors">auto_awesome</span>
+              </div>
+              <h3 class="font-headline text-2xl text-primary group-hover:text-white mb-4">Styling & Handover</h3>
+              <p class="text-sm text-on-surface-variant group-hover:text-white/70 leading-relaxed">
+                The final layer. We dress the space with bespoke furniture and art, ensuring every element is perfectly placed for your arrival.
+              </p>
+            </div>
+            <div class="pt-8 opacity-0 group-hover:opacity-100 transition-opacity">
+              <img alt="Handover styling" class="w-full h-32 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvMLoE1eBS5Dup6btS1rTQbJR_UH0e_IU7ZG01f2L6j4vAf5R8fGJxRr8Ny0FcO5zE3TgEa359S5jYTQQr5LOY42JoPTxMJiLglYC51TOshJrBPaXE-oDRyvaqN7aBweBF7rBGaM-XYwMQ_NcwBurOZETmE1BDaPZKCahiZ3wOtcEL04VuZag4oM4J6cnu68EHmevLhW1TkCHaJmlRKKZxWB1JMjxebASNMexPTVGfc4n8bCbq_hjl9yT8ysGfZqwbR1FBfYShlqg"/>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Detail Quote Section -->
+    <section class="py-40 px-12 bg-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <span class="material-symbols-outlined text-primary-fixed-dim text-6xl mb-12 block" style="font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;">format_quote</span>
+        <blockquote class="font-headline text-4xl lg:text-5xl text-primary leading-tight mb-12">
+          "Luxury is not about the abundance of objects, but the <span class="serif-italic">clarity of purpose</span> within a space."
+        </blockquote>
+        <cite class="font-label text-xs tracking-widest uppercase text-on-surface-variant">Aris Thorne — Principal Designer</cite>
+      </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="py-32 px-12 bg-surface-container-low">
+      <div class="max-w-[1920px] mx-auto">
+        <div class="grid grid-cols-12 gap-16">
+          <div class="col-span-12 lg:col-span-5">
+            <h2 class="font-headline text-5xl text-primary mb-8">Our Services</h2>
+            <p class="font-body text-lg text-on-surface-variant leading-relaxed mb-12">
+              From concept to completion, we offer a comprehensive suite of interior design services tailored to your unique vision.
+            </p>
+          </div>
+          <div class="col-span-12 lg:col-span-7 space-y-12">
+            <div class="group hover-lift p-8 bg-surface-container-lowest rounded-lg">
+              <div class="flex items-start gap-6">
+                <span class="material-symbols-outlined text-3xl text-primary">home</span>
+                <div>
+                  <h3 class="font-headline text-2xl text-primary mb-3">Full Residential Remodel</h3>
+                  <p class="font-body text-on-surface-variant leading-relaxed">
+                    Complete transformation of your home from concept to move-in ready, managing every detail with architectural precision.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="group hover-lift p-8 bg-surface-container-lowest rounded-lg">
+              <div class="flex items-start gap-6">
+                <span class="material-symbols-outlined text-3xl text-primary">weekend</span>
+                <div>
+                  <h3 class="font-headline text-2xl text-primary mb-3">Single Room Design</h3>
+                  <p class="font-body text-on-surface-variant leading-relaxed">
+                    Focused expertise on transforming one key space into a sanctuary that perfectly serves its purpose.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="group hover-lift p-8 bg-surface-container-lowest rounded-lg">
+              <div class="flex items-start gap-6">
+                <span class="material-symbols-outlined text-3xl text-primary">storefront</span>
+                <div>
+                  <h3 class="font-headline text-2xl text-primary mb-3">Commercial & Boutique Spaces</h3>
+                  <p class="font-body text-on-surface-variant leading-relaxed">
+                    Creating immersive retail and hospitality environments that elevate your brand experience.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="group hover-lift p-8 bg-surface-container-lowest rounded-lg">
+              <div class="flex items-start gap-6">
+                <span class="material-symbols-outlined text-3xl text-primary">palette</span>
+                <div>
+                  <h3 class="font-headline text-2xl text-primary mb-3">Art Curation & Styling</h3>
+                  <p class="font-body text-on-surface-variant leading-relaxed">
+                    Bespoke art selection, furniture curation, and final styling to complete your space with meaningful objects.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="bg-primary py-40 px-12 relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-1/3 h-full opacity-10">
+        <img alt="Background texture" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCafz0FYPOlcLPL5yGjJyDy2rO58ZTEzPtLgQai5W__pu-gG8awHs2-ZZOgvc0GV3r5bY15J-VjXLWjWVHGDwrbz6AulM5JsLz3UQUFStWXfNiiVSihWER_LhjGvyLnBzBQPci3A4j262RJeh5-vtJzTi0atqeQe6OaiN1knQveiAzvImfefxdnb1aJMlp7NaG6OIdLIRrwmPM7WiLrjZSkjAHulxbAIDLrpvsYxq1mlxWNOHmre8fDvE5MMVMc8Z0iacTE1EMyLrI"/>
+      </div>
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="max-w-2xl">
+          <h2 class="font-headline text-6xl text-white mb-10 leading-tight">Ready to redefine your living experience?</h2>
+          <p class="text-white/70 text-lg mb-12 max-w-lg">
+            Let us begin the conversation. Whether it is a single room or a full estate, we bring the same level of architectural intent to every project.
+          </p>
+          <div class="flex flex-wrap gap-6">
+            <a href="contact.html" class="bg-surface-bright text-primary px-12 py-5 rounded-md font-label text-sm tracking-widest uppercase hover:bg-primary-fixed transition-colors">
+              Begin Your Journey
+            </a>
+            <a href="portfolio.html" class="border border-white/20 text-white px-12 py-5 rounded-md font-label text-sm tracking-widest uppercase hover:bg-white/5 transition-colors">
+              View Portfolio
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#173329] w-full py-20">
+    <div class="flex flex-col items-center justify-center text-center px-8">
+      <div class="font-serif text-3xl text-[#fdf9f6] mb-8">VASTUSA INTERIOR HUB</div>
+      <div class="flex flex-wrap justify-center gap-8 mb-12">
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="index.html">Home</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="portfolio.html">Portfolio</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="services.html">Services</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="contact.html">Contact</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <div class="text-[#fdf9f6]/40 font-sans text-xs tracking-widest uppercase">
+        © 2026 VASTUSA INTERIOR HUB. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Portfolio | VASTUSA INTERIOR HUB</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Manrope:wght@200..800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-bright": "#fdf9f6",
+            "primary-fixed": "#caeada",
+            "on-tertiary-fixed": "#271907",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#fadec0",
+            "on-surface": "#1c1b1a",
+            "secondary-fixed": "#e1e3e2",
+            "tertiary": "#3c2b17",
+            "secondary-fixed-dim": "#c5c7c6",
+            "primary-container": "#2e4a3f",
+            "on-primary-container": "#9ab9ab",
+            "background": "#fdf9f6",
+            "on-error": "#ffffff",
+            "surface-container-high": "#ebe7e4",
+            "primary": "#173329",
+            "on-secondary-fixed-variant": "#444747",
+            "on-primary-fixed": "#032017",
+            "inverse-surface": "#31302f",
+            "secondary-container": "#e1e3e2",
+            "tertiary-fixed-dim": "#ddc2a6",
+            "surface-container-highest": "#e5e2df",
+            "surface-variant": "#e5e2df",
+            "surface-container-lowest": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#191c1c",
+            "surface-tint": "#486458",
+            "on-tertiary": "#ffffff",
+            "inverse-on-surface": "#f4f0ed",
+            "on-tertiary-container": "#c7ae92",
+            "on-secondary": "#ffffff",
+            "on-background": "#1c1b1a",
+            "surface-dim": "#ddd9d6",
+            "surface-container": "#f1edea",
+            "on-primary-fixed-variant": "#304c41",
+            "on-surface-variant": "#424845",
+            "primary-fixed-dim": "#aecebf",
+            "inverse-primary": "#aecebf",
+            "tertiary-container": "#54412c",
+            "on-primary": "#ffffff",
+            "outline-variant": "#c1c8c3",
+            "outline": "#727974",
+            "surface-container-low": "#f7f3f0",
+            "secondary": "#5c5f5f",
+            "on-tertiary-fixed-variant": "#56432e",
+            "on-secondary-container": "#626565",
+            "surface": "#fdf9f6",
+            "error": "#ba1a1a"
+          },
+          fontFamily: {
+            "headline": ["Newsreader", "serif"],
+            "body": ["Manrope", "sans-serif"],
+            "label": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    .serif-italic { font-style: italic; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .page-transition { animation: fadeIn 0.6s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hover-lift {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(28, 27, 26, 0.08);
+    }
+    .img-zoom {
+      transition: transform 1s ease;
+    }
+    .img-zoom:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed antialiased">
+
+  <!-- Top Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-[#fdf9f6]/70 backdrop-blur-xl shadow-sm shadow-[#1c1b1a]/5">
+    <div class="flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+      <a href="index.html" class="font-serif text-2xl font-light tracking-tighter text-[#173329]">VASTUSA INTERIOR HUB</a>
+      <div class="hidden md:flex items-center gap-10">
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="index.html">Home</a>
+        <a class="text-[#173329] border-b border-[#173329]/20 pb-1 font-serif text-lg tracking-tight transition-colors duration-300" href="portfolio.html">Portfolio</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="services.html">Services</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="contact.html">Contact</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <a href="contact.html" class="bg-primary text-on-primary px-8 py-2.5 rounded-md font-label text-sm tracking-widest uppercase opacity-80 hover:opacity-100 transition-opacity">
+        Inquire
+      </a>
+      <button id="mobileMenuBtn" class="md:hidden p-2" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobileMenuOverlay" class="mobile-menu-overlay fixed inset-0 bg-black/50 z-50 md:hidden"></div>
+
+  <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-surface-bright z-50 p-8 md:hidden">
+    <div class="flex justify-between items-center mb-12">
+      <span class="font-serif text-xl text-primary">Menu</span>
+      <button id="mobileMenuClose" class="p-2" aria-label="Close menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col space-y-6">
+      <a class="text-xl font-serif text-on-surface" href="index.html">Home</a>
+      <a class="text-xl font-serif text-primary" href="portfolio.html">Portfolio</a>
+      <a class="text-xl font-serif text-on-surface" href="services.html">Services</a>
+      <a class="text-xl font-serif text-on-surface" href="contact.html">Contact</a>
+      <a class="text-xl font-serif text-on-surface" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </div>
+
+  <main class="page-transition">
+    <!-- Hero Section -->
+    <section class="px-12 pt-40 pb-24 max-w-[1920px] mx-auto">
+      <div class="grid grid-cols-12 gap-6 items-end">
+        <div class="col-span-12 md:col-span-8">
+          <span class="font-label text-sm tracking-[0.3em] text-outline uppercase mb-6 block">The Curated Works</span>
+          <h1 class="font-headline text-6xl md:text-8xl font-light tracking-tighter leading-[0.9] text-primary">
+            Harmonizing space<br/>& substance.
+          </h1>
+        </div>
+        <div class="col-span-12 md:col-span-4 md:pl-12 pb-4">
+          <p class="font-body text-lg text-on-surface-variant leading-relaxed">
+            An exploration of residential and commercial environments where minimalism meets meaningful luxury. Each project is a dialogue between light, texture, and function.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Grid -->
+    <section class="px-12 max-w-[1920px] mx-auto">
+      <div class="flex flex-col space-y-32">
+
+        <!-- Project 1: The Monolith Kitchen -->
+        <article class="grid grid-cols-12 gap-8 items-center">
+          <div class="col-span-12 md:col-span-7 overflow-hidden">
+            <div class="group relative aspect-[4/5] bg-surface-container overflow-hidden hover-lift">
+              <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE3vOgL1aJ78EbN3glQJ5o1Cx-dQ4x1ZoIC7qnFTyWu5eZZQOCzZeuREjF5s25PQuwOLkSxIgGfUmIJg6RS5Gqc2Md1PL9oIwvVnSfJFA7cE18XDKnACGYZ6C2SHVOeb-_AgN0n4OfYZ0wZuW4x5WtCVRCBVM-f6wAzwQI0bQC24ns1Oj_8FBBPfMMmoiX4_x-TwoUoju22X56iqIO31_Xaocao4afLlGgx-iHcWB1sV7gp2b0E946FE8WFJr5NWRPmneaSBia96g" alt="Modern minimalist kitchen"/>
+              <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            </div>
+          </div>
+          <div class="col-span-12 md:col-span-4 md:col-start-9 flex flex-col justify-center">
+            <span class="font-label text-xs tracking-widest text-outline uppercase mb-4">Residential • 2023</span>
+            <h2 class="font-headline text-5xl mb-6 text-primary leading-tight">The Monolith Kitchen</h2>
+            <p class="font-body text-on-surface-variant mb-10 leading-relaxed max-w-sm">
+              A study in material weight and ethereal light. This project reimagines the culinary space as a sculptural centerpiece, utilizing rare Nero Marquina marble against soft oak textures.
+            </p>
+            <a class="group flex items-center gap-4 font-label text-sm tracking-widest uppercase text-primary" href="contact.html">
+              View More
+              <span class="material-symbols-outlined transition-transform group-hover:translate-x-2 duration-300">arrow_right_alt</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Projects 2 & 3: Double Gallery -->
+        <div class="grid grid-cols-12 gap-16">
+          <article class="col-span-12 md:col-span-6 mt-12">
+            <div class="group relative aspect-square bg-surface-container overflow-hidden mb-8 hover-lift">
+              <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz2yxN1FMbfyaJS4msfAKgxP5nsfxsIMjWcKOqyBUjSyg-WI3hYK5__Azdv622-kWciy5RxYj_OqT1dEARr_LS2PFhcB9wU_CmkHq5s40so_xeaUN65nuD4J5vyWUqs3NoViIR0u-xvi-4Hoo0d2hFUSgKD1ID9umq8jV6xT1wYJuY91OfliPFJzoDij6qpJKb22zAJOFuV_I-G0mTJ2FA06nOblIELxCUVtc0GLF4N5Vi3geAQCoV_l5ds54UfvcpzELAGYeB3SE" alt="Luxury modern living room"/>
+              <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            </div>
+            <div class="max-w-md">
+              <span class="font-label text-xs tracking-widest text-outline uppercase mb-3 block">Residential • 2024</span>
+              <h2 class="font-headline text-4xl mb-4 text-primary">Luxury Modern Living Room</h2>
+              <p class="font-body text-on-surface-variant mb-6 leading-relaxed">
+                Curating an atmosphere of calm. This expansive living area blends indoor/outdoor transitions with curated mid-century pieces.
+              </p>
+              <a class="group flex items-center gap-4 font-label text-sm tracking-widest uppercase text-primary" href="contact.html">
+                View More
+                <span class="material-symbols-outlined transition-transform group-hover:translate-x-2 duration-300">arrow_right_alt</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="col-span-12 md:col-span-5 md:col-start-8">
+            <div class="group relative aspect-[3/4] bg-surface-container overflow-hidden mb-8 hover-lift">
+              <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeS28VeuwIszGPCgOA1m7CHzmEEjHMCf0hx52yvRMXhF_ZUJFVS39SRqM0SM1kpV4DjArL1H3_kaijpuMLsbAW7lL_eUSr-1h14KujDT8flK--1h-vLSZaYnG2yMnlC9UrLDGBP-1sipte-UCRURzDmrYxOcnTBQkzPhy7EgRFhtonLeZ-MjAyFtzCeCEviQkNUX9LCYSrlrEkONlLQHKuZWUblzLMR4A_M_rvxdZhHlPOVXuIUS_WiYF-b50NgR4twxz9Fd-yAyQ" alt="Upscale boutique interior"/>
+              <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            </div>
+            <div>
+              <span class="font-label text-xs tracking-widest text-outline uppercase mb-3 block">Commercial • 2023</span>
+              <h2 class="font-headline text-4xl mb-4 text-primary">Elegant Boutique Store</h2>
+              <p class="font-body text-on-surface-variant mb-6 leading-relaxed">
+                Retail as a gallery experience. Soft organic forms and tactile surfaces create a hushed, reverent environment for luxury fashion.
+              </p>
+              <a class="group flex items-center gap-4 font-label text-sm tracking-widest uppercase text-primary" href="contact.html">
+                View More
+                <span class="material-symbols-outlined transition-transform group-hover:translate-x-2 duration-300">arrow_right_alt</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 4 & 5: Another Double -->
+        <div class="grid grid-cols-12 gap-16">
+          <article class="col-span-12 md:col-span-5">
+            <div class="group relative aspect-[4/5] bg-surface-container overflow-hidden mb-8 hover-lift">
+              <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1PXqBrM0PyXleIbuDUPUYsRpf5KnZ4SgEIWmunlTQnj92uyUzj_vx2d1OJIkvDj4af6VQ_2FDR18INFy4lHrO5MvVJFxwP-noJumUbDsz2F7rgJAUA8J26Lyi18YXaspzASMwfWz7MpViemsthyaadBAA5OmAgpOT-3NM_xxs4ToDCi98jTrw8zRjuu9ePzkweC4XrreQt2dj5F5aJ7Wvfu2Ua-0VX1SgQ_2dcB_73UyjgA9ZH_BhKUeUp_OuZC3S3vqLb3LMe_I" alt="Serene living space"/>
+              <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            </div>
+            <span class="font-label text-xs tracking-widest text-outline uppercase mb-3 block">Residential • 2024</span>
+            <h2 class="font-headline text-4xl mb-4 text-primary">Serene Hearth Residence</h2>
+            <p class="font-body text-on-surface-variant mb-6 leading-relaxed">
+              A complete home transformation focused on creating sanctuaries of calm through natural materials and considered layout.
+            </p>
+            <a class="group flex items-center gap-4 font-label text-sm tracking-widest uppercase text-primary" href="contact.html">
+              View More
+              <span class="material-symbols-outlined transition-transform group-hover:translate-x-2 duration-300">arrow_right_alt</span>
+            </a>
+          </article>
+
+          <article class="col-span-12 md:col-span-6 md:col-start-7">
+            <div class="group relative aspect-[16/10] bg-surface-container overflow-hidden mb-8 hover-lift">
+              <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9dateI8uX6X2DSdUFu6WQZRzyushRrpeWESgFFKaGGvKFgiJbA-G9YttYW3yVUt7VsvF3zcE-3JGn7t64PZZK9w62n10Y6kfPbVuxI0qhPhtzUAElxgQTev5cb5DWEMRuumQHAakjU-nh_KYAPVjzY9DzKgbNceT0xHYaZD4XzU945WCWXLW35A41GuCFETfVU0WcD0zOphuFoaQjxjiSkL6xxkC0Bk-LV_ghb-6q8w7iMZn20uWNZu1-wHhhw4ICyzhNS6mRZqQ" alt="Luxury home interior render"/>
+              <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            </div>
+            <span class="font-label text-xs tracking-widest text-outline uppercase mb-3 block">Residential • 2024</span>
+            <h2 class="font-headline text-4xl mb-4 text-primary">The Glass Pavilion</h2>
+            <p class="font-body text-on-surface-variant mb-6 leading-relaxed">
+              High ceilings and floor-to-ceiling windows define this architectural residence where interior and exterior merge seamlessly.
+            </p>
+            <a class="group flex items-center gap-4 font-label text-sm tracking-widest uppercase text-primary" href="contact.html">
+              View More
+              <span class="material-symbols-outlined transition-transform group-hover:translate-x-2 duration-300">arrow_right_alt</span>
+            </a>
+          </article>
+        </div>
+
+        <!-- Philosophy Callout -->
+        <div class="grid grid-cols-12 gap-8 py-24 border-t border-outline-variant/15">
+          <div class="col-span-12 md:col-span-5">
+            <h3 class="font-headline text-3xl text-primary leading-tight">
+              "Design is not simply how it looks, but how it feels to move through the silence of a well-conceived space."
+            </h3>
+          </div>
+          <div class="col-span-12 md:col-span-3 md:col-start-9">
+            <p class="font-label text-xs tracking-widest text-outline uppercase mb-4">Philosophy</p>
+            <p class="font-body text-sm text-on-surface-variant leading-relaxed">
+              Our process begins with the absence of sound. We strip back the unnecessary to find the soul of the room.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-40 px-12 bg-primary">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="font-headline text-5xl text-white mb-8">Inspired by What You've Seen?</h2>
+        <p class="font-body text-lg text-white/70 mb-12 max-w-2xl mx-auto">
+          Let's discuss how we can bring this level of intentional design to your space.
+        </p>
+        <a href="contact.html" class="inline-block bg-surface-bright text-primary px-12 py-5 rounded-md font-label tracking-widest uppercase hover:bg-primary-fixed transition-colors">
+          Start a Conversation
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#173329] w-full py-20">
+    <div class="flex flex-col items-center justify-center text-center px-8">
+      <div class="font-serif text-3xl text-[#fdf9f6] mb-8">VASTUSA INTERIOR HUB</div>
+      <div class="flex flex-wrap justify-center gap-8 mb-12">
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="index.html">Home</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="portfolio.html">Portfolio</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="services.html">Services</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="contact.html">Contact</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <div class="text-[#fdf9f6]/40 font-sans text-xs tracking-widest uppercase">
+        © 2026 VASTUSA INTERIOR HUB. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>

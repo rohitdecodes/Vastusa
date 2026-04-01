@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Contact | VASTUSA INTERIOR HUB</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Manrope:wght@200..800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-bright": "#fdf9f6",
+            "primary-fixed": "#caeada",
+            "on-tertiary-fixed": "#271907",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#fadec0",
+            "on-surface": "#1c1b1a",
+            "secondary-fixed": "#e1e3e2",
+            "tertiary": "#3c2b17",
+            "secondary-fixed-dim": "#c5c7c6",
+            "primary-container": "#2e4a3f",
+            "on-primary-container": "#9ab9ab",
+            "background": "#fdf9f6",
+            "on-error": "#ffffff",
+            "surface-container-high": "#ebe7e4",
+            "primary": "#173329",
+            "on-secondary-fixed-variant": "#444747",
+            "on-primary-fixed": "#032017",
+            "inverse-surface": "#31302f",
+            "secondary-container": "#e1e3e2",
+            "tertiary-fixed-dim": "#ddc2a6",
+            "surface-container-highest": "#e5e2df",
+            "surface-variant": "#e5e2df",
+            "surface-container-lowest": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#191c1c",
+            "surface-tint": "#486458",
+            "on-tertiary": "#ffffff",
+            "inverse-on-surface": "#f4f0ed",
+            "on-tertiary-container": "#c7ae92",
+            "on-secondary": "#ffffff",
+            "on-background": "#1c1b1a",
+            "surface-dim": "#ddd9d6",
+            "surface-container": "#f1edea",
+            "on-primary-fixed-variant": "#304c41",
+            "on-surface-variant": "#424845",
+            "primary-fixed-dim": "#aecebf",
+            "inverse-primary": "#aecebf",
+            "tertiary-container": "#54412c",
+            "on-primary": "#ffffff",
+            "outline-variant": "#c1c8c3",
+            "outline": "#727974",
+            "surface-container-low": "#f7f3f0",
+            "secondary": "#5c5f5f",
+            "on-tertiary-fixed-variant": "#56432e",
+            "on-secondary-container": "#626565",
+            "surface": "#fdf9f6",
+            "error": "#ba1a1a"
+          },
+          fontFamily: {
+            "headline": ["Newsreader", "serif"],
+            "body": ["Manrope", "sans-serif"],
+            "label": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    .serif-italic { font-style: italic; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .page-transition { animation: fadeIn 0.6s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hover-lift {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(28, 27, 26, 0.08);
+    }
+    .img-zoom {
+      transition: transform 1s ease;
+    }
+    .img-zoom:hover {
+      transform: scale(1.05);
+    }
+    /* Form focus styles */
+    .form-input:focus {
+      outline: none;
+      border-color: #173329;
+      background-color: #f7f3f0;
+    }
+    /* Custom select arrow */
+    select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23727974' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0 center;
+      background-size: 1.2em;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+
+  <!-- Top Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-[#fdf9f6]/70 backdrop-blur-xl shadow-sm shadow-[#1c1b1a]/5">
+    <div class="flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+      <a href="index.html" class="font-serif text-2xl font-light tracking-tighter text-[#173329]">VASTUSA INTERIOR HUB</a>
+      <div class="hidden md:flex items-center gap-10">
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="index.html">Home</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="portfolio.html">Portfolio</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="services.html">Services</a>
+        <a class="text-[#173329] border-b border-[#173329]/20 pb-1 font-serif text-lg tracking-tight transition-colors duration-300" href="contact.html">Contact</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <a href="contact.html" class="bg-primary text-on-primary px-8 py-2.5 rounded-md font-label text-sm tracking-widest uppercase opacity-80 hover:opacity-100 transition-opacity">
+        Inquire
+      </a>
+      <button id="mobileMenuBtn" class="md:hidden p-2" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobileMenuOverlay" class="mobile-menu-overlay fixed inset-0 bg-black/50 z-50 md:hidden"></div>
+
+  <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-surface-bright z-50 p-8 md:hidden">
+    <div class="flex justify-between items-center mb-12">
+      <span class="font-serif text-xl text-primary">Menu</span>
+      <button id="mobileMenuClose" class="p-2" aria-label="Close menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col space-y-6">
+      <a class="text-xl font-serif text-on-surface" href="index.html">Home</a>
+      <a class="text-xl font-serif text-on-surface" href="portfolio.html">Portfolio</a>
+      <a class="text-xl font-serif text-on-surface" href="services.html">Services</a>
+      <a class="text-xl font-serif text-primary" href="contact.html">Contact</a>
+      <a class="text-xl font-serif text-on-surface" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </div>
+
+  <main class="page-transition pt-32 pb-24">
+    <div class="max-w-[1400px] mx-auto px-8 grid grid-cols-12 gap-12 items-start">
+
+      <!-- Sidebar: Philosophy & Aesthetic -->
+      <div class="col-span-12 lg:col-span-5 space-y-16 lg:sticky lg:top-40">
+        <div class="space-y-6">
+          <span class="font-label text-xs tracking-[0.3em] text-primary/60 uppercase">Consultation</span>
+          <h1 class="font-serif text-6xl md:text-7xl font-extralight tracking-tighter leading-tight text-primary">
+            Design the life you<br/><i class="font-serif italic">deserve.</i>
+          </h1>
+          <p class="font-body text-lg text-on-surface-variant/80 max-w-md leading-relaxed">
+            Every project begins with a conversation. Share your vision with us, and let's craft a sanctuary that reflects your soul.
+          </p>
+        </div>
+
+        <!-- Philosophy Quote -->
+        <div class="relative pl-12 py-4">
+          <div class="absolute left-0 top-0 bottom-0 w-[1px] bg-primary/10"></div>
+          <blockquote class="space-y-4">
+            <p class="font-serif text-2xl italic font-light leading-snug text-primary/90">
+              "The essence of interior design will always be about people and how they live. It is about the realities of what makes for an attractive, civilized, meaningful environment."
+            </p>
+            <footer class="font-label text-xs tracking-widest uppercase text-on-surface-variant">— Albert Hadley</footer>
+          </blockquote>
+        </div>
+
+        <!-- Floating Detail Image -->
+        <div class="relative pt-12">
+          <div class="w-4/5 aspect-[4/5] overflow-hidden bg-surface-container hover-lift">
+            <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm4GYeI8NUq1AB5IBf8i1Mb6yptesPYZIc12aAHc6VfpD6BG_dABeLbzD-8huf2lM_BCMyJK9R0g0fU-d7IBuXL6sONFJO96apbfBk1RUlNT8HyfnfgAyBCw8wzQoTfmleg5C8KB-8eFr69CQeRJguZ_V2K2kh9kZzzf4HKNWBHKcZfGZZLXhvvRX0GrJIUPXMiNdCwMP_pyOwjKGEjKp4We-tUG8DGwnf80wJ0hZ6sfl5GBKnyDuyExcqtya6fgpdwE_vYY72I3k" alt="Minimalist luxury living room"/>
+          </div>
+          <div class="absolute -bottom-8 -right-4 w-1/2 aspect-square bg-surface-container-lowest shadow-2xl p-2 hidden md:block hover-lift">
+            <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD4TnG6OaPhvXEHpkeXvFlpH5j4whUoIkdng6FgiltVSJ9oQVaP8sSs04LtA6dCr0KIMVot0Kx_00T0LCooTRXGReQeQBlCIEX3B5QOumNoOW69KlKVHzssmGrwkcP1l2JCR2V12aizhEcz7XvvTvzSOUSgbFt0FOLtvh4rJ_7ZubvpLBllN-VszDqKWgHh74oem88Zw29QQrAvJVAHt77EPhdBKoxA0C1ECEOCUyBCzSfbChd8ntY90q11TyVTZsNBEIqsvTyuvk" alt="Interior textures"/>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="space-y-4 pt-8">
+          <p class="font-label text-xs tracking-widest uppercase text-on-surface-variant">Or reach us directly</p>
+          <a href="tel:09404515692" class="block font-body text-primary hover:text-primary-container transition-colors">094045 15692</a>
+          <a href="https://maps.app.goo.gl/QQWsS9cg6TdFd5wP9" target="_blank" rel="noopener noreferrer" class="block font-body text-primary hover:text-primary-container transition-colors">View on Google Maps</a>
+          <a href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer" class="block font-body text-primary hover:text-primary-container transition-colors">Instagram</a>
+        </div>
+      </div>
+
+      <!-- Main Form Section -->
+      <div class="col-span-12 lg:col-span-7 bg-surface-container-low p-8 md:p-16 rounded-xl hover-lift">
+        <form id="contactForm" class="space-y-12" action="#" method="POST">
+
+          <!-- Section: Identity -->
+          <div class="space-y-8">
+            <h2 class="font-serif text-3xl font-light text-primary">The Narrative</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="name">Full Name</label>
+                <input class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface placeholder:text-on-surface-variant/30" id="name" placeholder="Evelyn Thorne" type="text" required/>
+              </div>
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="email">Email Address</label>
+                <input class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface placeholder:text-on-surface-variant/30" id="email" placeholder="evelyn@domain.com" type="email" required/>
+              </div>
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="phone">Phone (Optional)</label>
+                <input class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface placeholder:text-on-surface-variant/30" id="phone" placeholder="+1 (555) 000-0000" type="tel"/>
+              </div>
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="location">Location</label>
+                <input class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface placeholder:text-on-surface-variant/30" id="location" placeholder="New York, NY" type="text"/>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Project Details -->
+          <div class="space-y-8">
+            <h2 class="font-serif text-3xl font-light text-primary">The Scope</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="project-type">Project Type</label>
+                <select class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface pr-8" id="project-type" required>
+                  <option value="">Select a project type</option>
+                  <option>Full Residential Remodel</option>
+                  <option>Single Room Transformation</option>
+                  <option>Commercial/Boutique Space</option>
+                  <option>Interior Styling & Art Curation</option>
+                  <option>New Construction Consultation</option>
+                </select>
+              </div>
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="budget">Estimated Budget</label>
+                <select class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface pr-8" id="budget">
+                  <option value="">Select a budget range</option>
+                  <option>$50k — $100k</option>
+                  <option>$100k — $250k</option>
+                  <option>$250k — $500k</option>
+                  <option>$500k — $1M</option>
+                  <option>$1M+</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Timeline -->
+          <div class="space-y-8">
+            <h2 class="font-serif text-3xl font-light text-primary">The Vision</h2>
+            <div class="grid grid-cols-1 gap-10">
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="timeline">Desired Timeline</label>
+                <select class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface pr-8" id="timeline">
+                  <option value="">When are you looking to begin?</option>
+                  <option>Immediately</option>
+                  <option>Within 1-3 months</option>
+                  <option>Within 3-6 months</option>
+                  <option>Within 6-12 months</option>
+                  <option>Just exploring for now</option>
+                </select>
+              </div>
+              <div class="relative group">
+                <label class="font-label text-[10px] tracking-[0.2em] uppercase text-primary/50 group-focus-within:text-primary transition-colors" for="notes">A brief note on your vision</label>
+                <textarea class="form-input w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 px-0 transition-all font-body text-on-surface placeholder:text-on-surface-variant/30 resize-none" id="notes" placeholder="Tell us about the atmosphere you wish to create, what inspires you, and any specific requirements..." rows="5"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <div class="pt-8">
+            <button class="w-full bg-primary text-on-primary py-6 rounded-md font-label text-sm tracking-[0.4em] uppercase hover:bg-primary-container transition-all flex items-center justify-center space-x-4 group shadow-xl shadow-primary/10" type="submit">
+              <span>Submit Inquiry</span>
+              <span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform duration-300">arrow_right_alt</span>
+            </button>
+            <p class="text-center font-body text-[10px] text-on-surface-variant/40 mt-6 tracking-widest uppercase">
+              We typically respond within 48 business hours
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <section class="px-8 mt-24">
+      <div class="max-w-[1400px] mx-auto">
+        <div class="bg-surface-container-low p-8 md:p-12 rounded-xl hover-lift">
+          <h2 class="font-serif text-4xl md:text-5xl font-light tracking-tight text-primary mb-4">Visit Our Studio</h2>
+          <p class="font-body text-on-surface-variant mb-8">
+            Front of Siddhivinayak Puram Dattanagar, ST Colony, Vishrambag, Sangli, Maharashtra 416415
+          </p>
+          <div class="w-full aspect-[16/9] overflow-hidden rounded-lg bg-surface-container-high">
+            <iframe
+              title="VASTUSA INTERIOR HUB location"
+              src="https://www.google.com/maps?q=VASTUSA+INTERIOR+HUB+Sangli&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-4">
+            <a href="https://maps.app.goo.gl/QQWsS9cg6TdFd5wP9" target="_blank" rel="noopener noreferrer" class="bg-primary text-on-primary px-6 py-3 rounded-md font-label text-xs tracking-widest uppercase hover:bg-primary-container transition-colors">
+              Open in Google Maps
+            </a>
+            <a href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer" class="border border-primary/20 text-primary px-6 py-3 rounded-md font-label text-xs tracking-widest uppercase hover:bg-primary/5 transition-colors">
+              View Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#173329] w-full py-20">
+    <div class="flex flex-col items-center justify-center text-center px-8">
+      <div class="font-serif text-3xl text-[#fdf9f6] mb-8">VASTUSA INTERIOR HUB</div>
+      <div class="flex flex-wrap justify-center gap-8 mb-12">
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="index.html">Home</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="portfolio.html">Portfolio</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="services.html">Services</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="contact.html">Contact</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <div class="text-[#fdf9f6]/40 font-sans text-xs tracking-widest uppercase">
+        © 2026 VASTUSA INTERIOR HUB. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>

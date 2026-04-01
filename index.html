@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>VASTUSA INTERIOR HUB | Interior Design Studio</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Manrope:wght@200..800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-bright": "#fdf9f6",
+            "primary-fixed": "#caeada",
+            "on-tertiary-fixed": "#271907",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#fadec0",
+            "on-surface": "#1c1b1a",
+            "secondary-fixed": "#e1e3e2",
+            "tertiary": "#3c2b17",
+            "secondary-fixed-dim": "#c5c7c6",
+            "primary-container": "#2e4a3f",
+            "on-primary-container": "#9ab9ab",
+            "background": "#fdf9f6",
+            "on-error": "#ffffff",
+            "surface-container-high": "#ebe7e4",
+            "primary": "#173329",
+            "on-secondary-fixed-variant": "#444747",
+            "on-primary-fixed": "#032017",
+            "inverse-surface": "#31302f",
+            "secondary-container": "#e1e3e2",
+            "tertiary-fixed-dim": "#ddc2a6",
+            "surface-container-highest": "#e5e2df",
+            "surface-variant": "#e5e2df",
+            "surface-container-lowest": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#191c1c",
+            "surface-tint": "#486458",
+            "on-tertiary": "#ffffff",
+            "inverse-on-surface": "#f4f0ed",
+            "on-tertiary-container": "#c7ae92",
+            "on-secondary": "#ffffff",
+            "on-background": "#1c1b1a",
+            "surface-dim": "#ddd9d6",
+            "surface-container": "#f1edea",
+            "on-primary-fixed-variant": "#304c41",
+            "on-surface-variant": "#424845",
+            "primary-fixed-dim": "#aecebf",
+            "inverse-primary": "#aecebf",
+            "tertiary-container": "#54412c",
+            "on-primary": "#ffffff",
+            "outline-variant": "#c1c8c3",
+            "outline": "#727974",
+            "surface-container-low": "#f7f3f0",
+            "secondary": "#5c5f5f",
+            "on-tertiary-fixed-variant": "#56432e",
+            "on-secondary-container": "#626565",
+            "surface": "#fdf9f6",
+            "error": "#ba1a1a"
+          },
+          fontFamily: {
+            "headline": ["Newsreader", "serif"],
+            "body": ["Manrope", "sans-serif"],
+            "label": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    .serif-italic { font-style: italic; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .tonal-transition { transition: background-color 0.5s ease; }
+    .page-transition { animation: fadeIn 0.6s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hover-lift {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(28, 27, 26, 0.08);
+    }
+    .img-zoom {
+      transition: transform 1s ease;
+    }
+    .img-zoom:hover {
+      transform: scale(1.05);
+    }
+    .stagger-1 { animation-delay: 0.1s; }
+    .stagger-2 { animation-delay: 0.2s; }
+    .stagger-3 { animation-delay: 0.3s; }
+    .stagger-4 { animation-delay: 0.4s; }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed antialiased">
+
+  <!-- Top Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-[#fdf9f6]/70 backdrop-blur-xl shadow-sm shadow-[#1c1b1a]/5">
+    <div class="flex justify-between items-center px-12 py-6 max-w-[1920px] mx-auto">
+      <a href="index.html" class="font-serif text-2xl font-light tracking-tighter text-[#173329]">VASTUSA INTERIOR HUB</a>
+      <div class="hidden md:flex items-center gap-10">
+        <a class="text-[#173329] border-b border-[#173329]/20 pb-1 font-serif text-lg tracking-tight transition-colors duration-300" href="index.html">Home</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="portfolio.html">Portfolio</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="services.html">Services</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="contact.html">Contact</a>
+        <a class="text-[#1c1b1a]/60 hover:text-[#173329] font-serif text-lg tracking-tight transition-colors duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <a href="contact.html" class="bg-primary text-on-primary px-8 py-2.5 rounded-md font-label text-sm tracking-widest uppercase opacity-80 hover:opacity-100 transition-opacity">
+        Inquire
+      </a>
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" class="md:hidden p-2" aria-label="Open menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobileMenuOverlay" class="mobile-menu-overlay fixed inset-0 bg-black/50 z-50 md:hidden"></div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-surface-bright z-50 p-8 md:hidden">
+    <div class="flex justify-between items-center mb-12">
+      <span class="font-serif text-xl text-primary">Menu</span>
+      <button id="mobileMenuClose" class="p-2" aria-label="Close menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col space-y-6">
+      <a class="text-xl font-serif text-primary" href="index.html">Home</a>
+      <a class="text-xl font-serif text-on-surface" href="portfolio.html">Portfolio</a>
+      <a class="text-xl font-serif text-on-surface" href="services.html">Services</a>
+      <a class="text-xl font-serif text-on-surface" href="contact.html">Contact</a>
+      <a class="text-xl font-serif text-on-surface" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </nav>
+  </div>
+
+  <main class="page-transition">
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center px-12 pt-24 overflow-hidden">
+      <div class="grid grid-cols-12 gap-8 w-full max-w-[1920px] mx-auto items-center">
+        <div class="col-span-12 lg:col-span-5 z-10">
+          <span class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant mb-6 block opacity-0 animate-fade-in">Interior Architecture & Design</span>
+          <h1 class="font-headline text-7xl md:text-8xl leading-[0.95] tracking-tighter text-primary mb-8">
+            Designing Spaces<br/>That Reflect You
+          </h1>
+          <p class="font-body text-lg text-on-surface-variant max-w-md mb-10 leading-relaxed">
+            We curate bespoke environments that harmonize personal narrative with architectural integrity, creating a legacy of comfort and quiet luxury.
+          </p>
+          <div class="flex items-center gap-8">
+            <a href="portfolio.html" class="bg-primary text-on-primary px-10 py-5 rounded-md font-label uppercase tracking-widest text-xs hover:shadow-xl transition-all duration-500">
+              View Portfolio
+            </a>
+            <a href="services.html" class="group flex items-center gap-2 font-label uppercase tracking-widest text-xs text-primary">
+              Our Process
+              <span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform duration-300">arrow_right_alt</span>
+            </a>
+          </div>
+        </div>
+        <div class="col-span-12 lg:col-span-7 relative">
+          <div class="aspect-[4/5] md:aspect-[16/11] overflow-hidden rounded-sm">
+            <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQnZE9h1QsVVeI3vTmXq5xJplhvH6iRsejL5zN_sKDie5X7eNcWFdakiokl42881GIuIiiD0B-WmXzoQwUsHrzV28FIv8Rq1xtU6Xd5E3BLUkQTGfDTwlxt7gqE1hvaydtYmH-J9UhTkmnbgRDBW_WSYyyx-Ma21cjNJlLMMfGqyY_Hw73h9Z8rhw2csfa1etU1kk9hYdx3PTT5S14z3UzQHmDtFu77bMCyEWstU6PXZ60bkkV_djzDR_1XtqVe7h453Mbuw-BMgg" alt="Luxury living room"/>
+          </div>
+          <!-- Floating Detail Element -->
+          <div class="absolute -bottom-12 -left-12 hidden xl:block w-64 h-80 bg-surface-container-lowest p-4 shadow-2xl hover-lift">
+            <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZLvUohXLeEnK9cHhMFXjIVg2tJxx3hGY7P-w9EUWunWzBIg7wAnm2h4XtGhamY-9Wwaj1ZYhoVCNRziF-bAk7eg6WwvEIfb_C6hP3A7WQ9KsYro-kxC0evBZGUHZ0ip-MQAhW66ZtMX3rgXvZh9GqmJcH-XBMgf9ng326O8f9wakRm2x-FwEtlN73u1T4E_m4Sv7wLWDNg1pNfT9c31dqXHWjgB_y-8X-KCG9chm1IwgXto85SABOteNLEFpmXZYIWH0vOIlJNQA" alt="Marble texture detail"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="py-32 bg-surface-container-low">
+      <div class="max-w-[1920px] mx-auto px-12">
+        <div class="grid grid-cols-12 gap-8 items-start">
+          <div class="col-span-12 lg:col-start-2 lg:col-span-4">
+            <h2 class="font-headline text-5xl text-primary leading-tight">Designing for the Discerning Homeowner</h2>
+          </div>
+          <div class="col-span-12 lg:col-start-7 lg:col-span-5">
+            <p class="font-body text-xl text-on-surface-variant leading-[1.8] mb-8">
+              Luxury is not about excess, but the elimination of the unnecessary. Our philosophy centers on "The Digital Curator"—where every textile, shadow, and surface is chosen with profound intentionality.
+            </p>
+            <p class="font-body text-base text-on-surface-variant/80 leading-relaxed italic">
+              "Serenity Interiors transformed our historic estate into a modern sanctuary without losing its soul. Their eye for detail is unparalleled in the industry."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materiality Section -->
+    <section class="py-40 bg-background">
+      <div class="max-w-[1920px] mx-auto px-12">
+        <div class="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-8">
+          <div>
+            <span class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant mb-4 block">Our Palette</span>
+            <h2 class="font-headline text-6xl text-primary">Materiality</h2>
+          </div>
+          <p class="max-w-sm font-body text-on-surface-variant leading-relaxed">
+            We source raw, honest materials from around the globe to ensure your space feels grounded in nature and heritage.
+          </p>
+        </div>
+        <div class="grid grid-cols-12 gap-12">
+          <div class="col-span-12 md:col-span-7">
+            <div class="bg-surface-container h-[600px] rounded-sm overflow-hidden group hover-lift">
+              <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyL7ymfstDQLGakYKvYWKbBsRR9_qbxhvEX74ZS0dlpOGmoVHkGpZrgvEDvzSrsSHLOdnWP2R6Mg8pYoJh0e2yHx4JoxUjUg5EQmIw1TET6h6TkKx3lLTYc2rMVI_J2fjv-DbFwkOD2hwI0dGvTHCew9uQKFHOR4Hs25IafSscHMHKo1-QCkiNJ4dyc0g50FHVZc0xYiX8WnENBLJsM7f-_4ft6VLUc5S3TtvUzsnV1mqhBny8gqlKTecn_ZtfOt5JcETVkDbl4Co" alt="Material samples"/>
+            </div>
+            <div class="mt-8 flex justify-between items-start">
+              <div>
+                <h3 class="font-headline text-3xl text-primary mb-2">Tactile Grounds</h3>
+                <p class="font-body text-on-surface-variant">Linen, Stone, and Raw Timber</p>
+              </div>
+              <span class="font-label text-sm text-primary/40">01 / 03</span>
+            </div>
+          </div>
+          <div class="col-span-12 md:col-span-5 flex flex-col gap-12 pt-24">
+            <div class="bg-surface-container-high h-[400px] rounded-sm overflow-hidden group hover-lift">
+              <img class="w-full h-full object-cover img-zoom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTCtWiakIPQRkq4k6PXVQeG221v0wXPUd0q0YH-qfawX6utGLYKGVwQi8s1cwNd-eDmxcD70Q4anWdmHMLPKs8FdzLh7Wfwn2vE4pQtkFUGxWO7ItTejTeONBNT2y5WjUxvwp8tSRbdjQFxZVvkMTCJXcfLXr6Q6W7AmO69VH884aTy9uNotoLXD9rnC4kHG32Cm7zOC_ftVGdunqG3bYFW4sUvjziyYAOkBcsZ54U4cK7PuKXmo4nRU6EkYdLxCJvmklzi2-LSAc" alt="Brass hardware"/>
+            </div>
+            <div>
+              <h3 class="font-headline text-3xl text-primary mb-2">Metals & Patina</h3>
+              <p class="font-body text-on-surface-variant">Unlacquered Brass and Aged Bronze</p>
+              <a href="services.html" class="mt-8 group flex items-center gap-2 font-label uppercase tracking-widest text-xs text-primary border-b border-primary/20 pb-2 hover:border-primary transition-colors">
+                Explore Materials
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-40 bg-primary text-on-primary relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCafz0FYPOlcLPL5yGjJyDy2rO58ZTEzPtLgQai5W__pu-gG8awHs2-ZZOgvc0GV3r5bY15J-VjXLWjWVHGDwrbz6AulM5JsLz3UQUFStWXfNiiVSihWER_LhjGvyLnBzBQPci3A4j262RJeh5-vtJzTi0atqeQe6OaiN1knQveiAzvImfefxdnb1aJMlp7NaG6OIdLIRrwmPM7WiLrjZSkjAHulxbAIDLrpvsYxq1mlxWNOHmre8fDvE5MMVMc8Z0iacTE1EMyLrI" alt="" class="w-full h-full object-cover"/>
+      </div>
+      <div class="max-w-[1920px] mx-auto px-12 relative z-10">
+        <div class="flex flex-col items-center text-center max-w-4xl mx-auto">
+          <span class="material-symbols-outlined text-5xl mb-12 opacity-40" style="font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;">format_quote</span>
+          <h2 class="font-headline text-4xl md:text-5xl leading-tight mb-16">
+            "Choosing Vastusa Interior Hub was the single most impactful decision of our renovation. They didn't just design a house; they created a canvas for our family's life to unfold."
+          </h2>
+          <div class="flex flex-col items-center">
+            <div class="w-16 h-16 rounded-full overflow-hidden mb-4 grayscale">
+              <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc1bSxjMRj-5CmgUP-eGXNRj79-cYyfWyf2nCRxve0IDBQ9FymbNyYPcxPeHQV7UfByZl_VCgfjyVjxsNdZQ4-NKXG5BV8mp0bhMUyqJ0VZd5_uLHq2dQtaLwBY9F9dvVXtr7wcUf4mSoOt8-hTVn2SLZQyJVVaB0Sm8364m-tMawCaVNhLRfwtf4sAxRMIc_37PmYO4nNUahnZc4TIj1WQ7gnZtaoVe1C5BVwKPXpSdtJ7WJGJ09-XK-8PVJJrPH6KVvTZBoOVGk" alt="The Henderson Family"/>
+            </div>
+            <p class="font-label uppercase tracking-[0.2em] text-xs">The Henderson Family</p>
+            <p class="font-body text-on-primary-container text-sm mt-1">Greenwich Residence</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-40 px-12 bg-surface-container-low">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="font-headline text-5xl text-primary mb-8">Ready to Begin Your Journey?</h2>
+        <p class="font-body text-lg text-on-surface-variant mb-12 max-w-2xl mx-auto">
+          Whether you're renovating a single room or an entire estate, we bring the same level of architectural intent to every project.
+        </p>
+        <div class="flex flex-wrap justify-center gap-6">
+          <a href="contact.html" class="bg-primary text-on-primary px-12 py-5 rounded-md font-label tracking-widest uppercase hover:bg-primary-container transition-colors">
+            Book a Consultation
+          </a>
+          <a href="portfolio.html" class="border border-primary/20 text-primary px-12 py-5 rounded-md font-label tracking-widest uppercase hover:bg-primary/5 transition-colors">
+            View Our Work
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#173329] w-full py-20">
+    <div class="flex flex-col items-center justify-center text-center px-8">
+      <div class="font-serif text-3xl text-[#fdf9f6] mb-8">VASTUSA INTERIOR HUB</div>
+      <div class="flex flex-wrap justify-center gap-8 mb-12">
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="index.html">Home</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="portfolio.html">Portfolio</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="services.html">Services</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="contact.html">Contact</a>
+        <a class="font-sans text-sm tracking-widest uppercase text-[#fdf9f6]/70 hover:text-white transition-all ease-in-out duration-300" href="https://www.instagram.com/_vastusa_interior_hub/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <div class="text-[#fdf9f6]/40 font-sans text-xs tracking-widest uppercase">
+        © 2026 VASTUSA INTERIOR HUB. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
