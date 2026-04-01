@@ -402,10 +402,34 @@ select {
    Mobile Refinements
    ============================================ */
 @media (max-width: 768px) {
-  /* Reduce aggressive desktop paddings and vertical spacing */
+  /* Use one consistent gutter across all sections on phones */
   .px-12 {
-    padding-left: 1.5rem !important;
-    padding-right: 1.5rem !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .px-10,
+  .px-8,
+  .px-6 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  /* Keep button paddings balanced and avoid cramped wrapped labels */
+  a.px-12,
+  button.px-12 {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  a.py-5,
+  button.py-5 {
+    padding-top: 0.85rem !important;
+    padding-bottom: 0.85rem !important;
+  }
+
+  .tracking-widest {
+    letter-spacing: 0.12em !important;
   }
 
   .pt-40 {
